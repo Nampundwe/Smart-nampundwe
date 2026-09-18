@@ -1,1 +1,1 @@
-# Smart-nampundwe a project to make nampubdwe a didgial place
+# Smart-nampundwe a project to make nampubdwe a digial place
